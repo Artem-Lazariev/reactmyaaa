@@ -18,6 +18,7 @@ function ColorList() {
         </ul>
     );
 }
+//
 function RenderApp({ name, text }) {
     return (<>
         <h1>{name}</h1>
